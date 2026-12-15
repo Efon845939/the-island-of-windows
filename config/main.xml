@@ -1,0 +1,549 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0       http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name="" />
+  <group name="General">
+    <entry name="glassEnabled" type="Bool">
+      <label>Blur the real desktop behind the island using KWin</label>
+      <default>true</default>
+    </entry>
+    <entry name="animationsEnabled" type="Bool">
+      <label>Animate island independently of desktop animation speed</label>
+      <default>true</default>
+    </entry>
+    <entry name="userName" type="String">
+      <label>Name shown in the idle greeting</label>
+      <default />
+    </entry>
+    <entry name="sizeMode" type="Int">
+      <label>Açık ada boyutu</label>
+      <default>1</default>
+    </entry>
+    <entry name="customExpandedWidth" type="Int">
+      <label>Özel açık genişlik (px)</label>
+      <default>540</default>
+    </entry>
+    <entry name="islandScale" type="Int">
+      <label>Ada ölçeği (%)</label>
+      <default>100</default>
+      <min>80</min>
+      <max>120</max>
+    </entry>
+    <entry name="compactHeight" type="Int">
+      <label>Kapalı kapsül yüksekliği (px)</label>
+      <default>34</default>
+    </entry>
+    <entry name="idleWidth" type="Int">
+      <label>Boşta kapsül genişliği, en az (px)</label>
+      <default>130</default>
+    </entry>
+    <entry name="mediaWidth" type="Int">
+      <label>Medya kapsülü genişliği (px)</label>
+      <default>320</default>
+    </entry>
+    <entry name="cornerRadius" type="Int">
+      <label>Açık köşe yarıçapı (px)</label>
+      <default>40</default>
+    </entry>
+    <entry name="glassStrength" type="Int">
+      <label>Cam saydamlığı (%)</label>
+      <default>100</default>
+    </entry>
+    <entry name="outlineEnabled" type="Bool">
+      <label>İnce dış çizgi</label>
+      <default>true</default>
+    </entry>
+    <entry name="islandOffsetX" type="Int">
+      <label>Açılan ada yatay kayması (px)</label>
+      <default>0</default>
+    </entry>
+    <entry name="passiveTopInset" type="Int">
+      <label>Bildirim ve göstergenin üst boşluğu (px)</label>
+      <default>8</default>
+    </entry>
+    <entry name="showClock" type="Bool">
+      <label>Saat</label>
+      <default>true</default>
+    </entry>
+    <entry name="showDate" type="Bool">
+      <label>Tarih</label>
+      <default>true</default>
+    </entry>
+    <entry name="showUnread" type="Bool">
+      <label>Okunmamış bildirim sayısı</label>
+      <default>true</default>
+    </entry>
+    <entry name="showVolumeControl" type="Bool">
+      <label>Ana görünümde ses sürgüsü</label>
+      <default>true</default>
+    </entry>
+    <entry name="showBrightnessControl" type="Bool">
+      <label>Ana görünümde ekran parlaklığı sürgüsü</label>
+      <default>true</default>
+    </entry>
+    <entry name="showKeyboardBrightnessControl" type="Bool">
+      <label>Ana görünümde klavye parlaklığı sürgüsü</label>
+      <default>true</default>
+    </entry>
+    <entry name="showQuickControls" type="Bool">
+      <label>Kompakt kısayollar</label>
+      <default>true</default>
+    </entry>
+    <entry name="showMedia" type="Bool">
+      <label>Çalarken medya kontrolleri</label>
+      <default>true</default>
+    </entry>
+    <entry name="showThumbnails" type="Bool">
+      <label>Albüm kapaklarını göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="scrollMediaTitle" type="Bool">
+      <label>Uzun parça adını kaydır</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleMixer" type="Bool">
+      <label>Ses mikseri kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleWeather" type="Bool">
+      <label>Hava durumu kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="showUpcomingIsland" type="Bool">
+      <label>Yaklaşan etkinlik adası</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleCalendar" type="Bool">
+      <label>Takvim kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleNotifications" type="Bool">
+      <label>Bildirim merkezi kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleAssistant" type="Bool">
+      <label>Ollama kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="showIndicators" type="Bool">
+      <label>Ada göstergelerini göster</label>
+      <default>false</default>
+    </entry>
+    <entry name="compactOsd" type="Bool">
+      <label>Kompakt KDE pop-up göstergeleri</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorVolume" type="Bool">
+      <label>Ses göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorBrightness" type="Bool">
+      <label>Ekran parlaklığı göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorKeyboard" type="Bool">
+      <label>Klavye parlaklığı göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorFan" type="Bool">
+      <label>Fan / güç profili göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorAura" type="Bool">
+      <label>Klavye renk modu göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorCaps" type="Bool">
+      <label>Caps Lock / Num Lock göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorMicrophone" type="Bool">
+      <label>Mikrofon göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="indicatorDuration" type="Int">
+      <label>Gösterge süresi (ms)</label>
+      <default>1800</default>
+    </entry>
+    <entry name="showNotificationAlerts" type="Bool">
+      <label>Gelen bildirimi adada göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="notificationDuration" type="Int">
+      <label>Bildirim gösterim süresi (ms)</label>
+      <default>5000</default>
+    </entry>
+    <entry name="whatsappHoverPreview" type="Bool">
+      <label>WhatsApp önizlemesini göster (yalnız büyütülünce)</label>
+      <default>true</default>
+    </entry>
+    <entry name="showNotificationPictures" type="Bool">
+      <label>Bildirimde sağlanan fotoğrafları göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="groupNotifications" type="Bool">
+      <label>Bildirimleri uygulamaya göre yığınla</label>
+      <default>true</default>
+    </entry>
+    <entry name="groupSenders" type="Bool">
+      <label>Gönderen bilgisi varsa ayrı yığınla</label>
+      <default>true</default>
+    </entry>
+    <entry name="hoverEnabled" type="Bool">
+      <label>İmleç üzerine gelince aç</label>
+      <default>true</default>
+    </entry>
+    <entry name="hoverDelay" type="Int">
+      <label>Açılma beklemesi (ms)</label>
+      <default>90</default>
+    </entry>
+    <entry name="closeDelay" type="Int">
+      <label>İmleç ayrıldıktan sonra kapanma (ms)</label>
+      <default>220</default>
+    </entry>
+    <entry name="returnHome" type="Bool">
+      <label>Her açılışta ana görünüme dön</label>
+      <default>true</default>
+    </entry>
+    <entry name="marqueeSpeed" type="Int">
+      <label>Kayan medya yazısı hızı (px/sn)</label>
+      <default>32</default>
+    </entry>
+    <entry name="fontScale" type="Int">
+      <label>Yazı boyutu (%)</label>
+      <default>115</default>
+    </entry>
+    <entry name="moduleTools" type="Bool">
+      <label>Hızlı işlemler kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleGame" type="Bool">
+      <label>Oyun modu kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="moduleLauncher" type="Bool">
+      <label>Uygulamalar kısayolu</label>
+      <default>true</default>
+    </entry>
+    <entry name="shortcutOrder" type="String">
+      <label>Kısayol sırası</label>
+      <default>2,3,4,5,6,10</default>
+    </entry>
+    <entry name="showSystemMeter" type="Bool">
+      <label>Ana menüde CPU / RAM göstergesi</label>
+      <default>true</default>
+    </entry>
+    <entry name="compactRest" type="Bool">
+      <label>Boşta kapalı ada daha dar, yalnızca saat olsun</label>
+      <default>true</default>
+    </entry>
+    <entry name="compactRestDelay" type="Int">
+      <label>Dar görünüme geçmeden önce boşta bekleme (sn)</label>
+      <default>8</default>
+      <min>2</min>
+      <max>120</max>
+    </entry>
+    <entry name="showPrivacyDots" type="Bool">
+      <label>Kamera (yeşil) ve mikrofon (turuncu) kullanım noktası</label>
+      <default>true</default>
+    </entry>
+    <entry name="accessoryAlerts" type="Bool">
+      <label>Pil %20 altına düşünce uyar</label>
+      <default>true</default>
+    </entry>
+    <entry name="headerGestures" type="Bool">
+      <label>Üst kenarda sürükleme hareketleri</label>
+      <default>true</default>
+    </entry>
+    <entry name="openHeightExtra" type="Int">
+      <label>Açık ada yüksekliği farkı (px)</label>
+      <default>0</default>
+    </entry>
+    <entry name="glassCoverage" type="Int">
+      <label>Camın kapladığı alan (%)</label>
+      <default>100</default>
+    </entry>
+    <entry name="assistantFolders" type="String">
+      <label>Asistana açık klasörler (satır başına bir yol)</label>
+      <default></default>
+    </entry>
+    <entry name="assistantModel" type="String">
+      <label>Yerel asistan modeli</label>
+      <default>qwen3.5:9b</default>
+    </entry>
+    <entry name="assistantServer" type="String">
+      <label>Yerel yapay zekâ sunucusu (ollama, llamacpp, lmstudio, jan)</label>
+      <default>ollama</default>
+    </entry>
+    <entry name="assistantServerModels" type="String">
+      <label>Sunucu başına son seçilen model (JSON)</label>
+      <default></default>
+    </entry>
+    <entry name="assistantJanKey" type="String">
+      <label>Jan yerel API anahtarı (düz metin saklanır)</label>
+      <default></default>
+    </entry>
+    <entry name="assistantAutonomous" type="Bool">
+      <label>Asistan otonom mod (onay sormadan dosya düzenle ve komut çalıştır)</label>
+      <default>false</default>
+    </entry>
+    <entry name="assistantThinking" type="Bool">
+      <label>Asistan thinking modu (uyumlu modellerde düşünme sürecini açar)</label>
+      <default>false</default>
+    </entry>
+    <entry name="assistantWeb" type="Bool">
+      <label>Asistan web ve dahili tarayıcı erişimi</label>
+      <default>false</default>
+    </entry>
+    <entry name="assistantOpenClawToken" type="String">
+      <label>OpenClaw yerel gateway token</label>
+      <default></default>
+    </entry>
+    <entry name="assistantBrowserWidth" type="Int">
+      <label>Dahili tarayıcı panel genişliği (px)</label>
+      <default>680</default>
+    </entry>
+    <entry name="assistantBrowserHeight" type="Int">
+      <label>Dahili tarayıcı panel yüksekliği (px)</label>
+      <default>600</default>
+    </entry>
+    <entry name="assistantBrowserZoom" type="Double">
+      <label>Dahili tarayıcı yakınlaştırma oranı</label>
+      <default>1.0</default>
+    </entry>
+    <entry name="backgroundImageEnabled" type="Bool">
+      <label>Açık adanın arkasında resim</label>
+      <default>true</default>
+    </entry>
+    <entry name="backgroundImage" type="String">
+      <label>Arka plan resmi (boş: kartal)</label>
+      <default></default>
+    </entry>
+    <entry name="backgroundOpacity" type="Int">
+      <label>Arka plan resminin görünürlüğü (%)</label>
+      <default>12</default>
+    </entry>
+    <entry name="backgroundSize" type="Int">
+      <label>Arka plan resminin boyutu (%)</label>
+      <default>72</default>
+    </entry>
+    <entry name="backgroundPosition" type="Int">
+      <label>Arka plan resminin yeri (0 orta, 1 sağ, 2 sol)</label>
+      <default>0</default>
+    </entry>
+    <entry name="launcherRequest" type="String">
+      <label>Meta ile uygulama araması isteği (dahili, KWin betiği yazar; elle değiştirmeyin)</label>
+      <default></default>
+    </entry>
+    <entry name="emojiRequest" type="String">
+      <label>Meta+. ile emoji seçici isteği (dahili, KWin betiği yazar; elle değiştirmeyin)</label>
+      <default></default>
+    </entry>
+    <entry name="emojiRecent" type="String">
+      <label>Son kullanılan emojiler (JSON)</label>
+      <default>[]</default>
+    </entry>
+    <entry name="gestureRequest" type="String">
+      <label>Üç parmak hareket isteği (dahili, yardımcı servis yazar; elle değiştirmeyin)</label>
+      <default></default>
+    </entry>
+    <entry name="touchpadGesturesEnabled" type="Bool">
+      <label>Üç parmak touchpad yukarı / aşağı hareketleri</label>
+      <default>true</default>
+    </entry>
+    <entry name="windowContext" type="String"><label>Pencere bağlamı (dahili)</label><default></default></entry>
+    <entry name="contextMediaEnabled" type="Bool"><label>Medya profili</label><default>true</default></entry>
+    <entry name="contextGameEnabled" type="Bool"><label>Oyun profili</label><default>true</default></entry>
+    <entry name="contextMeetingEnabled" type="Bool"><label>Toplantı profili</label><default>true</default></entry>
+    <entry name="autoBuzzMeeting" type="Bool"><label>Toplantı başlayınca Buzz ile otomatik not al</label><default>true</default></entry>
+    <entry name="autoRecordMeeting" type="Bool"><label>Toplantı başlayınca pencereyi (ses ve görüntü) otomatik kaydet</label><default>true</default></entry>
+    <entry name="buzzNotesDir" type="String"><label>Buzz toplantı notları klasörü (boş: Belgeler/Toplantı Notları)</label><default></default></entry>
+    <entry name="showGameHud" type="Bool"><label>Oyun modunda ayrık üst kenar adaları (FPS / Fan / GPU·CPU)</label><default>true</default></entry>
+    <entry name="gameHudLayouts" type="String"><label>Oyuna özel üst kenar HUD yerleşimi (JSON)</label><default>{}</default></entry>
+    <entry name="contextStudyEnabled" type="Bool"><label>Ders profili</label><default>true</default></entry>
+    <entry name="contextStudyManual" type="Bool"><label>Ders modunu aç</label><default>false</default></entry>
+    <entry name="fanMode" type="String">
+      <label>Fan modu (auto, quiet, balanced, performance) — güç profilinden bağımsız</label>
+      <default>auto</default>
+    </entry>
+    <entry name="waBridgeEnabled" type="Bool">
+      <label>WhatsApp Web kaçırılan bildirimleri yakala, zengin önizle ve alıntılı yanıtla</label>
+      <default>true</default>
+    </entry>
+    <entry name="muteWaDefaultSound" type="Bool">
+      <label>WhatsApp Web varsayılan bildirim sesini kapat</label>
+      <default>true</default>
+    </entry>
+    <entry name="waCustomSoundMode" type="Int">
+      <label>WhatsApp özel bildirim sesi (0 kapalı, 1 derin damla, 2 sıcak, 3 kısa, 4 özel dosya)</label>
+      <default>1</default>
+      <min>0</min>
+      <max>4</max>
+    </entry>
+    <entry name="waCustomSoundPath" type="String">
+      <label>WhatsApp özel bildirim sesi dosya yolu</label>
+      <default></default>
+    </entry>
+    <entry name="perAppBrightnessEnabled" type="Bool">
+      <label>Pencereye göre otomatik ekran ve klavye parlaklığı</label>
+      <default>true</default>
+    </entry>
+    <entry name="perAppBrightnessSyncScreen" type="Bool">
+      <label>Pencere değişince ekran parlaklığını uygula</label>
+      <default>true</default>
+    </entry>
+    <entry name="perAppBrightnessSyncKeyboard" type="Bool">
+      <label>Pencere değişince klavye parlaklığını uygula</label>
+      <default>true</default>
+    </entry>
+    <entry name="perAppBrightnessRules" type="String">
+      <label>Pencereye göre kayıtlı parlaklık profilleri (JSON)</label>
+      <default>{}</default>
+    </entry>
+    <entry name="lowPowerBundleEnabled" type="Bool">
+      <label>Pil düğmesinde 9 adımlı En Düşük Güç Modunu kullan</label>
+      <default>true</default>
+    </entry>
+    <entry name="lowPowerActive" type="Bool">
+      <label>En Düşük Güç Modu etkin (dahili)</label>
+      <default>false</default>
+    </entry>
+    <entry name="lowPowerScreenPercent" type="Int">
+      <label>En düşük güç modunda hedef ekran parlaklığı (%)</label>
+      <default>30</default>
+      <min>10</min>
+      <max>80</max>
+    </entry>
+    <entry name="lowPowerSteps" type="String">
+      <label>9 adımlı düşük güç modu özelleştirmesi (JSON)</label>
+      <default>{}</default>
+    </entry>
+    <entry name="lowPowerSnapshot" type="String">
+      <label>Düşük güç öncesi ayar yedeği (dahili JSON)</label>
+      <default></default>
+    </entry>
+    <entry name="prayerReminderEnabled" type="Bool">
+      <label>Ezan vakti yaklaşımı ve namaz hatırlatıcı</label>
+      <default>true</default>
+    </entry>
+    <entry name="prayerCity" type="String">
+      <label>Namaz vakti şehri</label>
+      <default>İstanbul</default>
+    </entry>
+    <entry name="prayerLatitude" type="String">
+      <label>Enlem (boş bırakılırsa İstanbul)</label>
+      <default>41.0082</default>
+    </entry>
+    <entry name="prayerLongitude" type="String">
+      <label>Boylam (boş bırakılırsa İstanbul)</label>
+      <default>28.9784</default>
+    </entry>
+    <entry name="prayerApproachMinutes" type="Int">
+      <label>Ezandan önce adada geri sayım süresi (dakika)</label>
+      <default>20</default>
+      <min>5</min>
+      <max>120</max>
+    </entry>
+    <entry name="prayerStandbyEnabled" type="Bool">
+      <label>Ezan vakti girince 30 saniyelik cami StandBy ekranı göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="prayerStandbyDurationSec" type="Int">
+      <label>Cami StandBy ekranı süresi (saniye)</label>
+      <default>30</default>
+      <min>15</min>
+      <max>90</max>
+    </entry>
+    <entry name="prayerStandbyAudio" type="Bool">
+      <label>StandBy ekranında ezan sesi çal</label>
+      <default>true</default>
+    </entry>
+    <entry name="prayerPenaltyEnabled" type="Bool">
+      <label>Kılınmayan her saat için rastgele ekran kapatma cezası</label>
+      <default>true</default>
+    </entry>
+    <entry name="pairControlCenterWithIsland" type="Bool">
+      <label>Launch standalone Control Center app alongside the island</label>
+      <default>false</default>
+    </entry>
+    <entry name="showScreenSharePreview" type="Bool">
+      <label>Toplantıda ekran paylaşımı önizleme kartını göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="showCalendarHoverCard" type="Bool">
+      <label>Mini takvim adasında hover detay kartını göster</label>
+      <default>true</default>
+    </entry>
+    <entry name="webPreviewEnabled" type="Bool">
+      <label>Bildirim bağlantılarını adanın içinde önizle</label>
+      <default>true</default>
+    </entry>
+    <entry name="resourceGuardEnabled" type="Bool">
+      <label>Proaktif sistem koruması (RAM / VRAM / CPU / Isı Safelock)</label>
+      <default>true</default>
+    </entry>
+    <entry name="resourceGuardAutoFreeze" type="Bool">
+      <label>Kritik eşikte en ağır işlemi otomatik dondur (SIGSTOP)</label>
+      <default>true</default>
+    </entry>
+    <entry name="resourceGuardWarnAvailMb" type="Int">
+      <label>Erken RAM uyarı eşiği (kalan boş MB)</label>
+      <default>2500</default>
+      <min>1024</min>
+      <max>8192</max>
+    </entry>
+    <entry name="resourceGuardCritAvailMb" type="Int">
+      <label>Kritik otomatik dondurma eşiği (kalan boş MB)</label>
+      <default>1024</default>
+      <min>512</min>
+      <max>4096</max>
+    </entry>
+    <entry name="resourceGuardMaxTempC" type="Int">
+      <label>Critical auto-freeze temperature threshold (°C)</label>
+      <default>98</default>
+      <min>82</min>
+      <max>105</max>
+    </entry>
+    <entry name="uiLanguage" type="Int">
+      <label>Interface language (0 Auto, 1 English, 2 Turkish, 3 Spanish, 4 French, 5 German, 6 Portuguese, 7 Russian, 8 Chinese, 9 Japanese, 10 Korean)</label>
+      <default>1</default>
+      <min>0</min>
+      <max>10</max>
+    </entry>
+    <entry name="showGameServerIp" type="Bool">
+      <label>Show raw game server IP address in Game Mode</label>
+      <default>false</default>
+    </entry>
+    <entry name="weatherAutoLocation" type="Bool">
+      <label>Automatically detect location for weather forecast</label>
+      <default>true</default>
+    </entry>
+    <entry name="weatherCustomCity" type="String">
+      <label>Custom weather city name when auto location is disabled</label>
+      <default></default>
+    </entry>
+    <entry name="ccGroupOrder" type="String">
+      <label>Control Center group tab order</label>
+      <default>home,connectivity,display,media,sound,weather,calendar,ai,tools,game</default>
+    </entry>
+    <entry name="ccHiddenGroups" type="String">
+      <label>Hidden Control Center group tabs (comma-separated)</label>
+      <default></default>
+    </entry>
+    <entry name="ccHiddenTiles" type="String">
+      <label>Hidden Control Center home tiles (comma-separated)</label>
+      <default></default>
+    </entry>
+    <entry name="ccTileUsage" type="String">
+      <label>Control Center quick tile tap frequency map (JSON)</label>
+      <default>{}</default>
+    </entry>
+    <entry name="ccWidgets" type="String">
+      <label>Apple-style modular Control Center widget layout (JSON array of {id, w, h})</label>
+      <default></default>
+    </entry>
+    <entry name="ccHeaderSlots" type="String">
+      <label>Top-right header pill slots (comma-separated control or app widget IDs)</label>
+      <default>wifi,bluetooth,battery,notifications</default>
+    </entry>
+  </group>
+</kcfg>

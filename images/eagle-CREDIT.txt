@@ -1,0 +1,4 @@
+eagle.png: cut out (sky removed, greyscale) from
+"Adult bald eagle in flight at Eastern Neck National Wildlife Refuge (34252248632).jpg"
+U.S. Fish and Wildlife Service Northeast Region, public domain.
+https://commons.wikimedia.org/wiki/File:Adult_bald_eagle_in_flight_at_Eastern_Neck_National_Wildlife_Refuge_(34252248632).jpg

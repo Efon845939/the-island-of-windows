@@ -1,0 +1,4 @@
+module org.kde.notificationmanager
+Notifications 1.0 Notifications.qml
+Settings 1.0 Settings.qml
+singleton Server 1.0 Server.qml

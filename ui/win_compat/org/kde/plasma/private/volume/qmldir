@@ -1,0 +1,6 @@
+module org.kde.plasma.private.volume
+singleton PulseAudio 1.0 PulseAudio.qml
+GlobalConfig 1.0 GlobalConfig.qml
+SinkModel 1.0 SinkModel.qml
+SourceModel 1.0 SourceModel.qml
+SinkInputModel 1.0 SinkInputModel.qml

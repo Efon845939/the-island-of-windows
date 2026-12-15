@@ -1,0 +1,2 @@
+module plasma.applet.org.kde.plasma.notifications
+singleton Globals 1.0 Globals.qml

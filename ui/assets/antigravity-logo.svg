@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 22 148 138" width="148" height="138" fill="none">
+  <defs>
+    <linearGradient id="agBase" x1="89.87" y1="28" x2="89.87" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a85ff"/>
+      <stop offset="48%" stop-color="#0076fd"/>
+      <stop offset="100%" stop-color="#017bfd"/>
+    </linearGradient>
+    <radialGradient id="agGreen" cx="62" cy="58" r="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27e77f" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#27e77f" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0076fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agRed" cx="112" cy="54" r="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ea4335" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#ea4335" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0076fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agYellow" cx="86" cy="34" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbc05" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#fe7f11" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0076fd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z" fill="url(#agBase)"/>
+  <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z" fill="url(#agGreen)"/>
+  <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z" fill="url(#agRed)"/>
+  <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z" fill="url(#agYellow)"/>
+</svg>

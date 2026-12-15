@@ -1,0 +1,4 @@
+module org.kde.plasma.private.batterymonitor
+InhibitionControl 1.0 InhibitionControl.qml
+PowerProfilesControl 1.0 PowerProfilesControl.qml
+BatteryControl 1.0 BatteryControl.qml

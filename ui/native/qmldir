@@ -1,0 +1,9 @@
+module native
+LinuxTools 1.0 LinuxTools.qml
+WindowMaterial 1.0 WindowMaterial.qml
+ScreenPower 1.0 ScreenPower.qml
+SystemIndicators 1.0 SystemIndicators.qml
+LauncherBridge 1.0 LauncherBridge.qml
+IslandData 1.0 IslandData.qml
+WebPreviewBridge 1.0 WebPreviewBridge.qml
+IslandTerminal 1.0 IslandTerminal.qml

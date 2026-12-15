@@ -1,0 +1,4 @@
+module org.kde.pipewire
+ScreencastingRequest 1.0 ScreencastingRequest.qml
+PipeWireSourceItem 1.0 PipeWireSourceItem.qml
+singleton Screencasting 1.0 Screencasting.qml
